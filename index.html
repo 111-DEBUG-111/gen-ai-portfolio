@@ -5,593 +5,175 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
   <!-- SEO Meta Tags -->
-  <title>Divyansh Rathore — AI Engineer & Product Builder Portfolio</title>
-  <meta name="description" content="Personal portfolio of Divyansh Rathore, an aspiring AI Engineer & Product Builder. Computer Science & Data Science student specializing in RAG, LangChain, FastAPI, and Qdrant.">
-  <meta name="keywords" content="Divyansh Rathore, AI Engineer, AI Product Builder, RAG, LangGraph, Qdrant, FastAPI, Python, Portfolio, Developer">
+  <title>Divyansh Rathore — AI Product Builder &amp; Systems Thinker</title>
+  <meta name="description" content="AI Knowledge Vault of Divyansh Rathore, an aspiring AI Engineer &amp; Product Builder. Specialized in solving real problems with LangGraph, FastAPI, and Qdrant.">
+  <meta name="keywords" content="Divyansh Rathore, AI Engineer, AI Product Builder, RAG, LangGraph, Qdrant, FastAPI, Python, Systems Thinker, Portfolio">
   <meta name="author" content="Divyansh Rathore">
   
   <!-- Open Graph / Social Cards -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Divyansh Rathore — AI Engineer Portfolio">
-  <meta property="og:description" content="Exploring AI, building RAG systems, and designing human-centric EdTech platforms. Check out the interactive RAG Chatbot widget!">
+  <meta property="og:title" content="Divyansh Rathore — AI Knowledge Vault">
+  <meta property="og:description" content="Explore an interactive force-directed neural network mapping out my projects, skills, education, and vision. Core brand: I build AI products that solve real friction.">
   
   <!-- Stylesheets -->
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <!-- Ambient Glow Effects -->
-  <div class="glow-orb glow-orb-cyan"></div>
-  <div class="glow-orb glow-orb-violet"></div>
 
-  <!-- Navbar -->
-  <nav class="navbar">
-    <div class="container nav-container">
-      <a href="#home" class="nav-logo">
-        DIVYANSH RATHORE
-        <span class="nav-logo-dot"></span>
-      </a>
-      
-      <div class="nav-links">
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#experience" class="nav-link">Experience</a>
-        <a href="#chatbot" class="nav-link active">AI Clone Chat</a>
-        <a href="Divyansh_Rathore_Resume.pdf" class="btn btn-secondary" style="padding: 8px 16px; font-size: 13px;" download>Resume</a>
+  <!-- ── A. TERMINAL BOOT LOADER OVERLAY ── -->
+  <div id="bootOverlay">
+    <div class="boot-console">
+      <div class="boot-header">
+        <div class="boot-dots">
+          <span class="boot-dot active"></span>
+          <span class="boot-dot"></span>
+          <span class="boot-dot"></span>
+        </div>
+        <span class="boot-title">neural_vault_initialize.sh</span>
+      </div>
+      <div class="boot-body" id="bootLogs">
+        <!-- Sequential log lines injected here -->
+      </div>
+      <div class="boot-skip">
+        <button class="boot-skip-btn" id="bootSkipBtn">Skip Boot Sequence (Access Vault)</button>
       </div>
     </div>
-  </nav>
+  </div>
 
-  <!-- Hero Section -->
-  <header id="home" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-left">
-        <span class="hero-tagline">BUILDING THE FUTURE OF COGNITIVE SOFTWARE</span>
-        <h1 class="hero-title">
-          Aspiring <span class="text-grad-cyan-violet">AI Engineer</span> &amp; <br>Product Builder
-        </h1>
-        <p class="hero-subtitle">
-          Computer Science &amp; Data Science Student  |  Learning · Building · Teaching
-        </p>
-        <p class="hero-desc">
-          I combine a rigorous engineering background with the product instincts of an educator. From designing multi-agent workflows to deploying context-aware RAG pipelines, my focus is translating complex AI architectures into seamless, high-value user products.
-        </p>
-        
-        <div class="hero-ctas">
-          <a href="#chatbot" class="btn btn-primary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-            Chat with AI Clone
-          </a>
-          <a href="#projects" class="btn btn-secondary">Explore Projects</a>
-        </div>
-
-        <div class="hero-contacts">
-          <a href="mailto:rathore455divyansh@gmail.com" class="hero-contact-item" id="contact-email">
-            <!-- Email SVG -->
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            rathore455divyansh@gmail.com
-          </a>
-          <a href="tel:+917974031583" class="hero-contact-item" id="contact-phone">
-            <!-- Phone SVG -->
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            +91 7974031583
-          </a>
-          <a href="https://github.com/111-DEBUG-111" class="hero-contact-item" target="_blank" id="contact-github">
-            <!-- GitHub SVG -->
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/divyansh-rathore-ba8b0a271/" class="hero-contact-item" target="_blank" id="contact-linkedin">
-            <!-- LinkedIn SVG -->
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-            LinkedIn
-          </a>
-          <a href="https://www.youtube.com/@debug.thoughts" class="hero-contact-item" target="_blank" id="contact-youtube">
-            <!-- YouTube SVG -->
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.163c-.272-1.016-1.07-1.815-2.085-2.086C19.577 3.582 12 3.582 12 3.582s-7.577 0-9.413.495c-1.015.271-1.813 1.07-2.085 2.086C0 8.002 0 12 0 12s0 3.998.502 5.837c.272 1.016 1.07 1.815 2.085 2.086 1.836.495 9.413.495 9.413.495s7.577 0 9.413-.495c1.015-.272 1.813-1.07 2.085-2.086C24 15.998 24 12 24 12s0-3.998-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            YouTube
-          </a>
-        </div>
-      </div>
-      
-      <div class="hero-right hero-visual">
-        <div class="cockpit-monitor">
-          <div class="monitor-header">
-            <div class="monitor-dots">
-              <span class="monitor-dot red"></span>
-              <span class="monitor-dot yellow"></span>
-              <span class="monitor-dot green"></span>
-            </div>
-            <span class="monitor-title">agent_status.sh</span>
-          </div>
-          
-          <div class="monitor-body">
-            <div class="monitor-row">
-              <span class="monitor-prompt">divyansh@port ~ %</span>
-              <span class="monitor-val">python -m ai_agent --init</span>
-            </div>
-            <div class="monitor-row" style="color: #6272a4;">
-              <span>&gt; Initializing neural system metrics...</span>
-            </div>
-            <div class="monitor-row">
-              <span>Status:</span>
-              <span style="color: #50fa7b;">ACTIVE</span>
-            </div>
-            <div class="monitor-row">
-              <span>Focus:</span>
-              <span style="color: #ffb86c;">RAG pipelines &amp; Agents</span>
-            </div>
-            <div class="monitor-row">
-              <span>Curriculum:</span>
-              <span style="color: #ff79c6;">B.Tech CS &amp; Data Science</span>
-            </div>
-            <div class="monitor-row">
-              <span>Location:</span>
-              <span>Delhi NCR, India</span>
-            </div>
-            
-            <div class="monitor-status">
-              <span>CPU: 4.2%</span>
-              <span class="status-online">Online</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Key Metrics Section -->
-  <section class="metrics container">
-    <div class="metrics-grid">
-      <div class="glass-card metric-card">
-        <div class="metric-num text-grad-cyan-violet">9.65</div>
-        <div class="metric-label">Semester 1 GPA</div>
-      </div>
-      <div class="glass-card metric-card purple-hover">
-        <div class="metric-num text-grad-violet-gold">2.4K+</div>
-        <div class="metric-label">YouTube Subscribers</div>
-      </div>
-      <div class="glass-card metric-card">
-        <div class="metric-num text-grad-cyan-violet">CampusGPT</div>
-        <div class="metric-label">Flagship RAG Assistant</div>
-      </div>
-      <div class="glass-card metric-card purple-hover">
-        <div class="metric-num text-grad-violet-gold">96.4%</div>
-        <div class="metric-label">12th CBSE Score</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">SHOWCASE</span>
-        <h2 class="section-title">Production-Grade Projects</h2>
-      </div>
-
-      <!-- CampusGPT Spotlight -->
-      <div class="projects-grid">
-        <div class="glass-card project-details-card">
-          <div>
-            <div class="project-meta">
-              <span class="tech-pill">Featured Project</span>
-              <div style="display: flex; gap: 12px; align-items: center;">
-                <a href="https://github.com/111-DEBUG-111/campusGPT" target="_blank" title="GitHub Repository">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                </a>
-                <a href="https://campus-gpt-blue.vercel.app/" target="_blank" title="Live Hosted Deployment">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                </a>
-                <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted);">2025</span>
-              </div>
-            </div>
-            
-            <h3 class="project-title text-grad-cyan-violet">CampusGPT</h3>
-            <p class="project-tagline">AI-Powered University Assistant</p>
-            
-            <p class="project-desc">
-              Identified that students struggled with fragmented information across university guidebooks, scattered WhatsApp threads, and senior files. Created a centralized, conversational system answering student queries with high accuracy.
-            </p>
-            
-            <ul class="project-bullet-list">
-              <li>Built a fully optimized RAG (Retrieval-Augmented Generation) pipeline.</li>
-              <li>Integrated semantic density matching and text partitioning protocols.</li>
-              <li>Implemented document reranking algorithms to optimize context payloads.</li>
-              <li>Utilized vector indices (Qdrant) and serverless databases to host files.</li>
-            </ul>
-          </div>
-
-          <div class="project-tech">
-            <span class="tech-pill">Python</span>
-            <span class="tech-pill">FastAPI</span>
-            <span class="tech-pill">Qdrant</span>
-            <span class="tech-pill">LangGraph</span>
-            <span class="tech-pill">System Design</span>
-          </div>
-        </div>
-
-        <!-- Terminal Widget -->
-        <div class="terminal-window">
-          <div class="terminal-header">
-            <div class="terminal-title">
-              <span class="monitor-dot red"></span>
-              <span style="color: var(--text-muted); font-size: 11px;">RAG_Query_Debugger.py</span>
-            </div>
-            <button class="terminal-action-btn" id="runSimBtn">Simulate Query Pipeline</button>
-          </div>
-          <div class="terminal-body" id="terminalBody">
-            <!-- Simulated Logs injected here -->
-            <div class="terminal-line info" style="font-style: italic;">Click "Simulate Query Pipeline" to run the execution traces.</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Secondary Projects Grid -->
-      <div class="sec-projects-grid">
-        <!-- ClauseGuard -->
-        <div class="glass-card purple-hover">
-          <div class="project-meta">
-            <span class="tech-pill violet">Group Project</span>
-            <div style="display: flex; gap: 12px; align-items: center;">
-              <a href="https://github.com/111-DEBUG-111/clauseguard" target="_blank" class="violet-hover" title="GitHub Repository">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-              </a>
-              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted);">LangGraph &bull; Streamlit &bull; Python</span>
-            </div>
-          </div>
-          <h3 class="project-title text-grad-violet-gold" style="font-size: 20px; margin-top: 8px;">ClauseGuard</h3>
-          <p class="project-tagline" style="font-size: 13px;">AI-Powered Legal Contract Risk Analyzer</p>
-          <p class="project-desc" style="font-size: 13.5px; margin-top: 8px;">
-            Automatically identifies and explains dangerous clauses in commercial contracts. Evolved from Phase 1 classical ML (TF-IDF + Logistic Regression, ~96% accuracy) to Phase 2 agentic LLM pipelines (LangGraph + Groq) to provide semantic reasoning, risk ratings, and actionable negotiation advice.
-          </p>
-        </div>
-
-        <!-- Third Lens -->
-        <div class="glass-card">
-          <div class="project-meta">
-            <span class="tech-pill">Civic Tech</span>
-            <div style="display: flex; gap: 12px; align-items: center;">
-              <a href="https://github.com/111-DEBUG-111/The-Third-Lens---Capstone" target="_blank" title="GitHub Repository">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-              </a>
-              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted);">React &bull; Node.js &bull; Express &bull; Prisma</span>
-            </div>
-          </div>
-          <h3 class="project-title text-grad-cyan-violet" style="font-size: 20px; margin-top: 8px;">The Third Lens</h3>
-          <p class="project-tagline" style="font-size: 13px;">AI-Driven News Perspective Aggregator</p>
-          <p class="project-desc" style="font-size: 13.5px; margin-top: 8px;">
-            A full-stack civic-tech platform designed to combat misinformation and ideological bias. Aggregates news, classifies source bias (left/right/neutral), and leverages Gemini AI to present multiple political perspectives on the same story, empowering users to understand issues from all angles.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Matrix Section -->
-  <section id="skills" class="skills-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">ENGINEERING INTENT</span>
-        <h2 class="section-title">Technical Skill Matrix</h2>
-      </div>
-
-      <div class="skills-layout">
-        <div class="skills-grid">
-          <!-- AI & ML -->
-          <div class="glass-card skill-card">
-            <h3 class="skill-category-title">
-              <!-- AI Icon -->
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-cyan)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M21 12H3M12 3v18"/></svg>
-              AI &amp; Machine Learning
-            </h3>
-            <div class="skill-list">
-              <span class="tech-pill skill-item" data-skill="RAG">RAG</span>
-              <span class="tech-pill skill-item" data-skill="Embeddings">Embeddings</span>
-              <span class="tech-pill skill-item" data-skill="Vector Search">Vector Search</span>
-              <span class="tech-pill skill-item" data-skill="NLP">NLP</span>
-              <span class="tech-pill skill-item" data-skill="LangGraph">LangGraph</span>
-              <span class="tech-pill skill-item" data-skill="LangChain">LangChain</span>
-              <span class="tech-pill skill-item" data-skill="Prompt Engineering">Prompt Eng.</span>
-            </div>
-          </div>
-
-          <!-- Backend & Systems -->
-          <div class="glass-card skill-card purple-hover">
-            <h3 class="skill-category-title">
-              <!-- Server Icon -->
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-violet)" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
-              Backend &amp; Development
-            </h3>
-            <div class="skill-list">
-              <span class="tech-pill violet skill-item" data-skill="Python">Python</span>
-              <span class="tech-pill violet skill-item" data-skill="FastAPI">FastAPI</span>
-              <span class="tech-pill violet skill-item" data-skill="REST APIs">REST APIs</span>
-              <span class="tech-pill violet skill-item" data-skill="System Design">System Design</span>
-            </div>
-          </div>
-
-          <!-- Databases -->
-          <div class="glass-card skill-card purple-hover">
-            <h3 class="skill-category-title">
-              <!-- DB Icon -->
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-violet)" stroke-width="2"><path d="M12 2C6.48 2 2 4.69 2 8v8c0 3.31 4.48 6 10 6s10-2.69 10-6V8c0-3.31-4.48-6-10-6z"/><path d="M2 14c0 3.31 4.48 6 10 6s10-2.69 10-6"/><path d="M2 8c0 3.31 4.48 6 10 6s10-2.69 10-6"/></svg>
-              Databases
-            </h3>
-            <div class="skill-list">
-              <span class="tech-pill violet skill-item" data-skill="MySQL">MySQL</span>
-              <span class="tech-pill violet skill-item" data-skill="PostgreSQL">PostgreSQL</span>
-              <span class="tech-pill violet skill-item" data-skill="MongoDB">MongoDB</span>
-              <span class="tech-pill violet skill-item" data-skill="Qdrant">Qdrant</span>
-              <span class="tech-pill violet skill-item" data-skill="ChromaDB">ChromaDB</span>
-            </div>
-          </div>
-
-          <!-- Builder Strengths -->
-          <div class="glass-card skill-card">
-            <h3 class="skill-category-title">
-              <!-- Sparkles Icon -->
-              <svg viewBox="0 0 24 24" fill="none" stroke="var(--color-cyan)" stroke-width="2"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m11.32 11.32l.707.707M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
-              Builder &amp; Educator
-            </h3>
-            <div class="skill-list">
-              <span class="tech-pill skill-item" data-skill="Educational Storytelling">Explanatory Teaching</span>
-              <span class="tech-pill skill-item" data-skill="Communication">Communication</span>
-              <span class="tech-pill skill-item" data-skill="Builder Mindset">Builder Mindset</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Info Panel -->
-        <div class="glass-card skills-info-panel">
-          <div class="info-panel-header">
-            Interactive Details Drawer
-          </div>
-          <div class="info-panel-body">
-            <div id="infoPlaceholder" class="info-placeholder">
-              Hover or click on any technology pill to inspect its application context and use-case analysis.
-            </div>
-            <div id="infoDetails" class="info-details" style="display: none;">
-              <h4 id="infoTitle" class="text-grad-cyan-violet" style="font-size: 20px;">Skill Name</h4>
-              <p id="infoDesc">Skill description details go here...</p>
-              
-              <div id="infoUsecase" class="info-usecase">
-                <div class="info-usecase-title">Production Context</div>
-                <p id="infoUsecaseText">Detailed practical context details...</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience & Leadership Section -->
-  <section id="experience" class="experience">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">MILESTONES</span>
-        <h2 class="section-title">Timeline &amp; Background</h2>
-      </div>
-
-      <div class="timeline">
-        <!-- Newton School -->
-        <div class="timeline-item edu">
-          <div class="timeline-badge"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="timeline-title">B.Tech in CS &amp; Data Science</h3>
-              <div class="timeline-org">Newton School of Technology, Rishihood University</div>
-            </div>
-            <span class="timeline-date">2024 – 2028 (Present)</span>
-          </div>
-          
-          <ul class="timeline-bullets">
-            <li>Maintaining an outstanding academic trajectory with Sem 1 CGPA of <strong>9.65 / 10</strong>.</li>
-            <li>Core Coursework: Data Structures &amp; Algorithms, Linear Algebra, Probability &amp; Statistics, Database Systems, Software Engineering &amp; System Design, and Intro to Gen AI.</li>
-          </ul>
-          
-          <div class="timeline-gpas">
-            <div class="timeline-gpa-box">
-              <span>Sem 1:</span>
-              <span class="gpa-tag">9.65 GPA</span>
-            </div>
-            <div class="timeline-gpa-box">
-              <span>Sem 2:</span>
-              <span class="gpa-tag">9.00 GPA</span>
-            </div>
-            <div class="timeline-gpa-box">
-              <span>Sem 3:</span>
-              <span class="gpa-tag">9.10 GPA</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Public Policy President -->
-        <div class="timeline-item">
-          <div class="timeline-badge"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="timeline-title">President, Public Policy Club</h3>
-              <div class="timeline-org">Rishihood University</div>
-            </div>
-            <span class="timeline-date">2025 – 2026</span>
-          </div>
-          <p class="timeline-desc">
-            Leading youth-focused initiatives on civic awareness, governance, and critical thinking. Organized interactive policy discussions and governance dialogues simplifying structural systems for students.
-          </p>
-          <div class="timeline-quote">
-            <p>"Transforming youth into thinkers, and thinkers into visionary changemakers."</p>
-          </div>
-        </div>
-
-        <!-- YouTube Channel -->
-        <div class="timeline-item">
-          <div class="timeline-badge"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="timeline-title">Founder &amp; Tech Educator</h3>
-              <div class="timeline-org">Self-Founded Learning Channel (YouTube)</div>
-            </div>
-            <span class="timeline-date">2020 – Present</span>
-          </div>
-          
-          <ul class="timeline-bullets">
-            <li>Created and published learning videos across Physics, Chemistry, Math, History, and CBSE curriculums.</li>
-            <li>Organically reached <strong>2,400+ subscribers</strong>, with peak video views hitting 40K–50K.</li>
-            <li>Directly tutored and supported CBSE students, translating online footprint into personal mentorship.</li>
-          </ul>
-          
-          <div class="timeline-quote">
-            <p>"Education should be for life, not for a mere living."</p>
-          </div>
-        </div>
-
-        <!-- BootCamp Volunteer -->
-        <div class="timeline-item">
-          <div class="timeline-badge"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="timeline-title">Operations Volunteer</h3>
-              <div class="timeline-org">Rashtram School of Public Leadership</div>
-            </div>
-            <span class="timeline-date">2024</span>
-          </div>
-          <p class="timeline-desc">
-            Served on the operational core team for India's premier residential public policy program. Coordinate on-ground logistics, session sequences, and hospitality experiences for over 100 delegates of diverse academic backgrounds.
-          </p>
-        </div>
-
-        <!-- Sri Sathya Sai High School -->
-        <div class="timeline-item edu">
-          <div class="timeline-badge"></div>
-          <div class="timeline-header">
-            <div>
-              <h3 class="timeline-title">Higher Secondary Education</h3>
-              <div class="timeline-org">Sri Sathya Sai Higher Secondary School (CBSE)</div>
-            </div>
-            <span class="timeline-date">Graduated 2024</span>
-          </div>
-          <p class="timeline-desc">
-            Puttaparthi, Andhra Pradesh. Academic Record: Class XII: <strong>96.4%</strong> | Class X: <strong>95.2%</strong>.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Strengths spotlight -->
-  <section class="strengths container">
-    <div class="section-header" style="margin-bottom: 30px;">
-      <span class="section-tag">DIFFERENTIATORS</span>
-      <h2 class="section-title">Core Strengths</h2>
-    </div>
+  <!-- ── B. MAIN DASHBOARD SPLIT WORKSPACE ── -->
+  <main class="dashboard">
     
-    <div class="strengths-grid">
-      <div class="glass-card strength-card">
-        <div class="strength-icon">🔍</div>
-        <h3 class="strength-title">Uncompromising Curiosity</h3>
-        <p class="strength-desc">Constantly reading and exploring AI advancements, multi-agent frameworks, cloud architectures, and vector indexing schemas to stay on the absolute frontier of code development.</p>
+    <!-- LEFT PANEL: Force-Directed Neural Network Canvas -->
+    <section class="panel-network">
+      
+      <!-- Floating Canvas HUD -->
+      <div class="canvas-hud">
+        <h1 class="hud-title">
+          <span class="hud-logo-glow"></span>
+          DIVYANSH RATHORE
+        </h1>
+        <p class="hud-tag">System Node: AI_KNOWLEDGE_VAULT_V2 // NST</p>
       </div>
-      <div class="glass-card strength-card purple-hover">
-        <div class="strength-icon">🛠️</div>
-        <h3 class="strength-title">Builder Mindset</h3>
-        <p class="strength-desc">Focused on quick iteration from concept to working prototypes. Believes in writing executable files, resolving memory limits, and deploying production code early.</p>
+      
+      <!-- Interactive Graph Canvas -->
+      <div class="graph-container">
+        <canvas id="graphCanvas"></canvas>
       </div>
-      <div class="glass-card strength-card gold">
-        <div class="strength-icon">📢</div>
-        <h3 class="strength-title">Educator-Grade Clarity</h3>
-        <p class="strength-desc">Honed through scripting and creating educational media for thousands of organic viewers. Skilled at translating complex, low-level technical parameters into clear design proposals.</p>
+      
+      <!-- Canvas Legends -->
+      <div class="canvas-legend">
+        <div class="legend-item">
+          <span class="legend-dot you"></span> Profile Central
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot ai"></span> AI &amp; ML Systems
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot design"></span> Product Engineering
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot edu"></span> Education &amp; Policy
+        </div>
       </div>
-    </div>
-
-    <div class="focus-header">Focus &amp; Interest Areas</div>
-    <div class="focus-pills">
-      <span class="focus-pill">EdTech &amp; Digital Learning</span>
-      <span class="focus-pill">AI in Education</span>
-      <span class="focus-pill">Learning Experience Design</span>
-      <span class="focus-pill">Educational Media &amp; Storytelling</span>
-      <span class="focus-pill">Youth Civic Awareness</span>
-      <span class="focus-pill">Product Development</span>
-    </div>
-  </section>
-
-  <!-- AI Sandbox Chat Agent Clone -->
-  <section id="chatbot" class="ai-sandbox">
-    <div class="container">
-      <div class="section-header" style="text-align: center;">
-        <span class="section-tag">INTERACTIVE PROTOTYPE</span>
-        <h2 class="section-title">Query My AI Portfolio Agent</h2>
-        <p style="color: var(--text-muted); font-size: 14px; margin-top: 8px; max-width: 600px; margin-left: auto; margin-right: auto;">
-          An embedded AI Clone of Divyansh. Click any prompt suggestion or type your own question below to inspect a simulated local RAG search retrieval.
-        </p>
+      
+      <!-- Canvas controls HUD -->
+      <div class="canvas-controls">
+        <button class="control-btn" id="btnResetGraph" title="Reset Network Geometry">
+          <svg viewBox="0 0 24 24"><path d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+        </button>
+        <button class="control-btn" id="btnFreezeGraph" title="Toggle Network Physics Lock">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+        </button>
       </div>
-
-      <div class="chat-wrapper">
-        <div class="glass-card chat-card">
-          <!-- Chat Header -->
-          <div class="chat-header">
-            <div class="chat-header-left">
-              <div class="chat-avatar">DR</div>
-              <div class="chat-title-block">
-                <span class="chat-agent-name">Divyansh Clone (AI Assistant)</span>
-                <span class="chat-agent-status">Status: Hybrid Retrieval Agent Online</span>
+      
+      <!-- Bottom filters -->
+      <div class="panel-filter-bar">
+        <span class="filter-label">HIGHLIGHT SUBNETS:</span>
+        <button class="filter-pill active" onclick="highlightGraphSubnet('all', this)">All Nodes</button>
+        <button class="filter-pill" onclick="highlightGraphSubnet('ai', this)">AI &amp; ML</button>
+        <button class="filter-pill" onclick="highlightGraphSubnet('design', this)">Product &amp; Systems</button>
+        <button class="filter-pill" onclick="highlightGraphSubnet('edu', this)">Education &amp; Policy</button>
+      </div>
+    </section>
+    
+    <!-- RIGHT PANEL: Detailed Vault Inspector -->
+    <section class="panel-inspector">
+      
+      <!-- Tabs header navigation -->
+      <div class="inspector-tabs">
+        <div class="inspector-tab active" id="inspectorTabProfile">Vault Inspector</div>
+        <div class="inspector-tab" id="inspectorTabChat">Ask AI Clone</div>
+      </div>
+      
+      <div class="inspector-body">
+        <!-- Content Pane A: Dynamic Node Inspector -->
+        <div class="tab-content active" id="tabContentMain">
+          <div id="inspectorContent">
+            <!-- Dynamic templated HTML layouts injected here from app.js -->
+          </div>
+        </div>
+        
+        <!-- Content Pane B: persistent Ask Divyansh chatbot -->
+        <div class="tab-content" id="tabContentChat">
+          <div class="chat-container">
+            <div class="chat-messages" id="chatBody">
+              <div class="chat-message assistant">
+                Hello! I am Divyansh's RAG-powered Clone. I Notice recurring user problems and search custom institutional data logs to answer them.
+                <p class="narrative-text" style="font-size: 13px; color: var(--text-muted); margin-top: 6px;">
+                  Try clicking a suggestion chip below or enter your own query about his code, capstones, or public policy club.
+                </p>
+                <div class="chat-metadata" style="opacity: 0.7;">
+                  [Neural System Online]<br>&raquo; Synapsed database vectors: 9 documents<br>&raquo; Similarity threshold: 0.70
+                </div>
               </div>
             </div>
-            <div class="chat-header-actions">
-              <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--text-muted);">Model: RAG-Sim-v2</span>
+            
+            <!-- Quick Chips -->
+            <div class="chat-suggestions">
+              <button class="chat-suggestion-btn">Tell me about CampusGPT</button>
+              <button class="chat-suggestion-btn">What is ClauseGuard?</button>
+              <button class="chat-suggestion-btn">Explain your YouTube channel</button>
+              <button class="chat-suggestion-btn">Show me your AI/ML skills</button>
             </div>
-          </div>
-
-          <!-- Chat Messages Body -->
-          <div class="chat-body" id="chatBody">
-            <div class="chat-message assistant">
-              Hello! I am Divyansh's interactive portfolio agent clone, built using localized context retrieval patterns. Ask me anything about his projects, skills, education, or teaching credentials!
-              <div class="chat-metadata" style="opacity: 0.7;">
-                [RAG System Initialized]<br>&raquo; Context Vectors Loaded: 9 documents<br>&raquo; Query Router Status: Ready
-              </div>
+            
+            <!-- Message Input Area -->
+            <div class="chat-input-area">
+              <input type="text" id="chatInput" class="chat-input" placeholder="Query AI Clone..." autocomplete="off">
+              <button id="chatSendBtn" class="chat-send-btn">
+                <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+              </button>
             </div>
-          </div>
-
-          <!-- Quick Suggestions Chips -->
-          <div class="chat-suggestions">
-            <button class="chat-suggestion-btn">Tell me about CampusGPT</button>
-            <button class="chat-suggestion-btn">What are your AI/ML skills?</button>
-            <button class="chat-suggestion-btn">Explain your YouTube channel</button>
-            <button class="chat-suggestion-btn">What are your core strengths?</button>
-          </div>
-
-          <!-- Input Area -->
-          <div class="chat-input-area">
-            <input type="text" id="chatInput" class="chat-input" placeholder="Type a question about Divyansh..." autocomplete="off">
-            <button id="chatSendBtn" class="chat-send-btn">
-              <!-- Send Arrow SVG -->
-              <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
-            </button>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div class="footer-left">
-        <div class="footer-motto">"Don't care for marks, but for remarks."</div>
-        <div class="footer-copy">&copy; 2026 Divyansh Rathore. All rights reserved. Deployed using custom client RAG modules.</div>
-      </div>
-      
-      <div class="footer-right">
-        <a href="mailto:rathore455divyansh@gmail.com" class="footer-link">Email</a>
-        <a href="https://www.linkedin.com/in/divyansh-rathore-ba8b0a271/" target="_blank" class="footer-link">LinkedIn</a>
-        <a href="https://github.com/111-DEBUG-111" target="_blank" class="footer-link">GitHub</a>
-        <a href="https://www.youtube.com/@debug.thoughts" target="_blank" class="footer-link">YouTube</a>
-      </div>
-    </div>
-  </footer>
+    </section>
+  </main>
 
   <!-- Scripts -->
   <script src="app.js"></script>
+  
+  <!-- Inline helper scripts to glue canvas highlight actions to UI buttons -->
+  <script>
+    function highlightGraphSubnet(category, element) {
+      // Toggle button active state
+      document.querySelectorAll('.filter-pill').forEach(btn => btn.classList.remove('active'));
+      element.classList.add('active');
+      
+      // Update canvas graph highlight states
+      if (typeof nodes !== 'undefined') {
+        nodes.forEach(node => {
+          if (category === 'all' || node.category === category || node.category === 'you') {
+            node.radius = node.id === 'you' ? 32 : (node.id === 'ai' || node.id === 'product' || node.id === 'edu' || node.id === 'policy' ? 22 : 16);
+          } else {
+            node.radius = 4; // Shrink unrelated nodes
+          }
+        });
+      }
+    }
+    
+    // Auto-expose highlight function globally
+    window.highlightGraphSubnet = highlightGraphSubnet;
+  </script>
 </body>
 </html>
