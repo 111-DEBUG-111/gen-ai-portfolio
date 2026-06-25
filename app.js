@@ -58,7 +58,7 @@ const PORTFOLIO_KB = [
   },
   {
     keywords: ["contact", "email", "phone", "linkedin", "github", "address", "location"],
-    answer: "Let's connect! Email: rathore455divyansh@gmail.com | Phone: +91 7974031583 | LinkedIn: linkedin.com/in/divyansh-rathore-ba8b0a271 | GitHub: github.com/Divyansh455. I am based in Delhi NCR, India.",
+    answer: "Let's connect! Email: rathore455divyansh@gmail.com | Phone: +91 7974031583 | LinkedIn: linkedin.com/in/divyansh-rathore-ba8b0a271 | GitHub: github.com/111-DEBUG-111. I am based in Delhi NCR, India.",
     sources: ["contact_card.json"],
     tags: "Contact"
   }
