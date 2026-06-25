@@ -10,7 +10,7 @@ const PORTFOLIO_KB = [
   },
   {
     keywords: ["campusgpt", "campus-gpt", "campus gpt", "assistant", "university", "flagship", "project", "major project"],
-    answer: "CampusGPT is my flagship AI project! It is a deployed university assistant that resolves a major pain point: students trying to find info scattered across groups, docs, and seniors. I built a complete RAG pipeline with query rewriting, semantic search (Qdrant), document reranking (BGE Reranker), and metadata filtering to provide instant, context-aware answers to student queries.",
+    answer: "CampusGPT is my flagship AI project! It is a deployed university assistant that resolves a major pain point: students trying to find info scattered across groups, docs, and seniors. I built a complete RAG pipeline with query rewriting, semantic search (Qdrant), document reranking (BGE Reranker), and metadata filtering to provide instant, context-aware answers to student queries. GitHub: https://github.com/111-DEBUG-111/campusGPT | Live Demo: https://campus-gpt-blue.vercel.app/",
     sources: ["projects/campus_gpt.md", "rag_pipeline.py"],
     tags: "Projects"
   },
@@ -46,13 +46,13 @@ const PORTFOLIO_KB = [
   },
   {
     keywords: ["clauseguard", "clause guard", "contract", "risk analyzer", "legal", "group project", "langgraph", "streamlit", "python"],
-    answer: "ClauseGuard is an AI-powered legal contract risk analyzer that automatically identifies and explains dangerous clauses in commercial contracts. Developed as a group project, it evolved through two phases: Phase 1 uses classical ML (TF-IDF + Logistic Regression, ~96% accuracy) for fast offline classification; Phase 2 uses an agentic LLM pipeline (LangGraph + Groq + FAISS) to provide semantic reasoning, risk ratings (Critical/High/Medium/Low), per-clause severity badges, plain-English explanations, and negotiation advice.",
+    answer: "ClauseGuard is an AI-powered legal contract risk analyzer that automatically identifies and explains dangerous clauses in commercial contracts. Developed as a group project, it evolved through two phases: Phase 1 uses classical ML (TF-IDF + Logistic Regression, ~96% accuracy) for fast offline classification; Phase 2 uses an agentic LLM pipeline (LangGraph + Groq + FAISS) to provide semantic reasoning, risk ratings (Critical/High/Medium/Low), per-clause severity badges, plain-English explanations, and negotiation advice. GitHub: https://github.com/111-DEBUG-111/clauseguard",
     sources: ["projects/clause_guard.md"],
     tags: "Projects"
   },
   {
     keywords: ["third lens", "thirdlens", "civic", "policy", "react", "vite", "node", "express", "prisma", "other projects"],
-    answer: "The Third Lens is a full-stack civic-tech platform designed to combat misinformation and ideological bias in news consumption. Built with React 19, Vite, Tailwind CSS, Node.js, Express 5.1, and Prisma ORM (MySQL), it aggregates news articles, classifies source bias (left/right/neutral), and uses Gemini AI to present multiple political perspectives on the same story—allowing users to understand complex issues from all angles.",
+    answer: "The Third Lens is a full-stack civic-tech platform designed to combat misinformation and ideological bias in news consumption. Built with React 19, Vite, Tailwind CSS, Node.js, Express 5.1, and Prisma ORM (MySQL), it aggregates news articles, classifies source bias (left/right/neutral), and uses Gemini AI to present multiple political perspectives on the same story—allowing users to understand complex issues from all angles. GitHub: https://github.com/111-DEBUG-111/The-Third-Lens---Capstone",
     sources: ["projects/third_lens.md"],
     tags: "Projects"
   },

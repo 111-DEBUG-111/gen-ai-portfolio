@@ -575,6 +575,22 @@ code, .code-font {
   margin-bottom: 16px;
 }
 
+.project-meta a {
+  color: var(--text-muted);
+  transition: color 0.2s ease, transform 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.project-meta a:hover {
+  color: var(--color-cyan);
+  transform: scale(1.15);
+}
+
+.project-meta a.violet-hover:hover {
+  color: var(--color-violet);
+}
+
 .project-title {
   font-size: 24px;
   color: var(--text-main);
