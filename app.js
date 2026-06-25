@@ -1183,6 +1183,69 @@ if (inspectorTabChat) inspectorTabChat.addEventListener("click", () => switchTab
 
 
 // ── 4. CHATBOT RAG CLONE ENGINE ──
+const PORTFOLIO_KB = [
+  {
+    keywords: ["hello", "hi", "hey", "who are you", "who is", "divyansh", "rathore", "intro", "biography", "background"],
+    answer: "I am Divyansh Rathore, an aspiring AI Engineer & AI Product Builder. I am currently a 2nd-year B.Tech student in Computer Science & Data Science at Newton School of Technology (Rishihood University). I love blending hard computer science and ML skills with the communication instincts of an educator to build human-centered AI products.",
+    sources: ["about_me.txt", "cv_header.json"],
+    tags: "Bio"
+  },
+  {
+    keywords: ["campusgpt", "campus-gpt", "campus gpt", "assistant", "university", "flagship", "project", "major project"],
+    answer: "CampusGPT is my flagship AI project! It is a deployed university assistant that resolves a major pain point: students trying to find info scattered across groups, docs, and seniors. I built a complete RAG pipeline with query rewriting, semantic search (Qdrant), document reranking (BGE Reranker), and metadata filtering to provide instant, context-aware answers to student queries. GitHub: https://github.com/111-DEBUG-111/campusGPT | Live Demo: https://campus-gpt-blue.vercel.app/",
+    sources: ["projects/campus_gpt.md", "rag_pipeline.py"],
+    tags: "Projects"
+  },
+  {
+    keywords: ["skills", "technical skills", "languages", "coding", "technologies", "tech stack", "languages", "python", "javascript", "sql"],
+    answer: "My technical stack is focused on building AI products. Core Languages: Python, JavaScript, and SQL. AI & ML: RAG (Retrieval-Augmented Generation), Embeddings, Vector Databases, NLP, LangGraph, LangChain, and Prompt Engineering. Backend: FastAPI, REST APIs, System Design. Databases: Qdrant, ChromaDB, PostgreSQL, MongoDB, MySQL.",
+    sources: ["skills_matrix.json"],
+    tags: "Skills"
+  },
+  {
+    keywords: ["youtube", "content creation", "creator", "teaching", "videos", "channel", "physics", "chemistry", "math", "educator"],
+    answer: "I founded an educational YouTube channel (reached 2,400+ subscribers organically, with top videos gaining 40K–50K views) where I publish tutorials on Physics, Chemistry, Math, and History for CBSE students. My motto is: 'Education should be for life, not for a mere living.' Teaching forces me to simplify complex topics, which is crucial when designing AI user experiences.",
+    sources: ["youtube_analytics.csv", "pedagogy_manifesto.txt"],
+    tags: "Education & Teaching"
+  },
+  {
+    keywords: ["education", "gpa", "cgpa", "grades", "newton", "nst", "rishihood", "sri sathya sai", "school", "college", "university", "coursework"],
+    answer: "I am studying CS & Data Science at Newton School of Technology (Rishihood University, 2024-2028). I secured a CGPA of 9.65/10 in Sem 1. Coursework includes: DSA, Probability & Stats, Linear Algebra, Database Systems, Software Engineering, System Design, and Intro to Gen AI. Previously, I studied at Sri Sathya Sai Higher Secondary School in Puttaparthi, AP, scoring 96.4% in 12th CBSE.",
+    sources: ["academic_transcript.pdf", "syllabus_2025.md"],
+    tags: "Education"
+  },
+  {
+    keywords: ["leadership", "public policy", "club", "president", "rashtram", "bootcamp", "youth", "civic"],
+    answer: "I serve as the President of the Public Policy Club at Rishihood University (2025-2026), leading youth-focused initiatives on civic awareness and governance. I was also a core volunteer at the Public Policy BootCamp (Rashtram School of Public Leadership), managing operations and sessions for over 100 delegates. I believe in 'transforming youth into thinkers, and thinkers into visionary changemakers.'",
+    sources: ["leadership_log.md", "policy_club_charter.txt"],
+    tags: "Leadership"
+  },
+  {
+    keywords: ["strengths", "curiosity", "builder", "mindset", "communication", "soft skills"],
+    answer: "My three core strengths are: 1. Curiosity (constantly exploring cloud innovations, multi-agent frameworks, and advanced RAG), 2. Builder Mindset (moving ideas quickly into working code), and 3. Communication (being able to break down complex technical topics for any audience, from policy students to YouTube learners).",
+    sources: ["personal_evaluation.json"],
+    tags: "Bio"
+  },
+  {
+    keywords: ["clauseguard", "clause guard", "contract", "risk analyzer", "legal", "group project", "langgraph", "streamlit", "python"],
+    answer: "ClauseGuard is an AI-powered legal contract risk analyzer that automatically identifies and explains dangerous clauses in commercial contracts. Developed as a group project, it evolved through two phases: Phase 1 uses classical ML (TF-IDF + Logistic Regression, ~96% accuracy) for fast offline classification; Phase 2 uses an agentic LLM pipeline (LangGraph + Groq + FAISS) to provide semantic reasoning, risk ratings (Critical/High/Medium/Low), per-clause severity badges, plain-English explanations, and negotiation advice. GitHub: https://github.com/111-DEBUG-111/clauseguard",
+    sources: ["projects/clause_guard.md"],
+    tags: "Projects"
+  },
+  {
+    keywords: ["third lens", "thirdlens", "civic", "policy", "react", "vite", "node", "express", "prisma", "other projects"],
+    answer: "The Third Lens is a full-stack civic-tech platform designed to combat misinformation and ideological bias in news consumption. Built with React 19, Vite, Tailwind CSS, Node.js, Express 5.1, and Prisma ORM (MySQL), it aggregates news articles, classifies source bias (left/right/neutral), and uses Gemini AI to present multiple political perspectives on the same story—allowing users to understand complex issues from all angles. GitHub: https://github.com/111-DEBUG-111/The-Third-Lens---Capstone",
+    sources: ["projects/third_lens.md"],
+    tags: "Projects"
+  },
+  {
+    keywords: ["contact", "email", "phone", "linkedin", "github", "address", "location"],
+    answer: "Let's connect! Email: rathore455divyansh@gmail.com | Phone: +91 7974031583 | LinkedIn: linkedin.com/in/divyansh-rathore-ba8b0a271 | GitHub: github.com/111-DEBUG-111. I am based in Delhi NCR, India.",
+    sources: ["contact_card.json"],
+    tags: "Contact"
+  }
+];
+
 const chatBody = document.getElementById("chatBody");
 const chatInput = document.getElementById("chatInput");
 const chatSendBtn = document.getElementById("chatSendBtn");
