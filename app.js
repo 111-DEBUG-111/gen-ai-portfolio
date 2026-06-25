@@ -83,11 +83,11 @@ let draggedNode = null;
 let isPhysicsFrozen = false;
 
 // Physics parameters
-const repulsionStrength = 3500;
-const springStiffness = 0.05;
-const springLength = 200;
-const gravityStrength = 0.008;
-const damping = 0.88;
+let repulsionStrength = 3500;
+let springStiffness = 0.05;
+let springLength = 200;
+let gravityStrength = 0.008;
+let damping = 0.88;
 
 // Dragging track state
 let mouseX = 0;
@@ -206,6 +206,17 @@ function resizeCanvas() {
   const parent = canvas.parentElement;
   canvas.width = parent.clientWidth;
   canvas.height = parent.clientHeight;
+  
+  // Dynamically scale physics parameters on mobile screens to prevent clutter/overflow
+  if (canvas.width < 768) {
+    springLength = 100;
+    repulsionStrength = 1300;
+    gravityStrength = 0.015;
+  } else {
+    springLength = 200;
+    repulsionStrength = 3500;
+    gravityStrength = 0.008;
+  }
 }
 
 window.addEventListener("resize", () => {
@@ -495,6 +506,73 @@ if (canvas) {
       isDragging = false;
     }
   });
+
+  // Touch events support for mobile devices
+  canvas.addEventListener("touchstart", (e) => {
+    if (e.touches.length === 0) return;
+    const touch = e.touches[0];
+    const rect = canvas.getBoundingClientRect();
+    mouseX = touch.clientX - rect.left;
+    mouseY = touch.clientY - rect.top;
+    
+    // Find if a node is touched
+    let foundNode = null;
+    for (let i = 0; i < nodes.length; i++) {
+      const node = nodes[i];
+      const dx = mouseX - node.x;
+      const dy = mouseY - node.y;
+      if (dx * dx + dy * dy < (node.radius + 15) * (node.radius + 15)) { // Extra padding for touch accuracy
+        foundNode = node;
+        break;
+      }
+    }
+    
+    if (foundNode) {
+      isDragging = true;
+      draggedNode = foundNode;
+      draggedNode.isLocked = true;
+      draggedNode.vx = 0;
+      draggedNode.vy = 0;
+      
+      dragStartX = mouseX;
+      dragStartY = mouseY;
+      
+      // Prevent default behavior (e.g., page scrolling) only when dragging a node
+      e.preventDefault();
+    }
+  }, { passive: false });
+  
+  canvas.addEventListener("touchmove", (e) => {
+    if (!isDragging || !draggedNode || e.touches.length === 0) return;
+    const touch = e.touches[0];
+    const rect = canvas.getBoundingClientRect();
+    mouseX = touch.clientX - rect.left;
+    mouseY = touch.clientY - rect.top;
+    
+    draggedNode.x = mouseX;
+    draggedNode.y = mouseY;
+    
+    e.preventDefault(); // Prevent scrolling while dragging
+  }, { passive: false });
+  
+  canvas.addEventListener("touchend", (e) => {
+    if (isDragging && draggedNode) {
+      draggedNode.isLocked = false;
+      
+      // Calculate travel displacement
+      const dx = mouseX - dragStartX;
+      const dy = mouseY - dragStartY;
+      const dist = Math.sqrt(dx * dx + dy * dy);
+      
+      // If minimal displacement, treat as tap selection
+      if (dist < clickThreshold) {
+        selectNode(draggedNode);
+      }
+      
+      draggedNode = null;
+      isDragging = false;
+    }
+  }, { passive: true });
 }
 
 // Graph Controls Bindings
