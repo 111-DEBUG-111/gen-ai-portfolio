@@ -83,10 +83,10 @@ let draggedNode = null;
 let isPhysicsFrozen = false;
 
 // Physics parameters
-const repulsionStrength = 850;
+const repulsionStrength = 3500;
 const springStiffness = 0.05;
-const springLength = 140;
-const gravityStrength = 0.03;
+const springLength = 200;
+const gravityStrength = 0.008;
 const damping = 0.88;
 
 // Dragging track state
@@ -417,12 +417,8 @@ function drawGraph() {
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     
-    // Render label offset under small nodes, centered in large nodes
-    if (node.radius > 20) {
-      ctx.fillText(node.label, node.x, node.y - 12);
-    } else {
-      ctx.fillText(node.label, node.x, node.y + node.radius + 14);
-    }
+    // Render label offset under all nodes
+    ctx.fillText(node.label, node.x, node.y + node.radius + 15);
   });
 }
 
